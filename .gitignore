@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# 환경변수 (Spotify API 키)
+.env
+
+# 의존성
+node_modules/
+package-lock.json
+
+# 빌드 결과물
+dist/
+
+# Claude Code
+CLAUDE.md
